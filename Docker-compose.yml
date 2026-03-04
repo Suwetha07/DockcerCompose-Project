@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+    flower-app-web:
+     image: suwetha07/flowerimage:latest
+     container_name: flowerimage
+     ports:
+      - "3016:3015"
+
+    java-web-app:
+      image: muralisocial123/transaction-image
+      container_name: java-app
+      ports:
+        - "8081:8000"
+    cart-app:
+      image: muralisocial123/ey-cart:v1.1.0
+      container_name: ey-cart
+      ports:
+        - "3001:3000"
+    fitness-app:build: 
+      image: muralisocial123/ust-pratice-fitness:v1.1.0
+      container_name: fitness-app
+      ports:
+        - "5001:5000" 
+
+
+    
